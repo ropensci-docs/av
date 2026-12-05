@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "ab82d5bc1329900404eee7e4781975c35cfd402f",
+    "author": "Mark Colley <39366189+M-Colley@users.noreply.github.com>",
+    "time": "2026-12-05T15:41:03Z",
+    "files": 2,
+    "merge": false,
+    "message": "Document the PCM output of read_audio_bin (#77)\n\nDescribe the interleaved signed 32-bit samples, output attributes, and handling of R integer NA.\n\nRefs #38"
+  },
+  "repo": "https://github.com/ropensci/av",
+  "pkg": "av",
+  "time": "2026-12-05T17:57:56Z"
+}
